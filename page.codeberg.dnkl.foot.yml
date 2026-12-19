@@ -107,8 +107,8 @@ modules:
     sources:
       - type: git
         url: https://codeberg.org/dnkl/foot.git
-        commit: ab33c9a19d626f8d0ac0bd1adfdba21946ada948
-        tag: 1.28.0
+        commit: da1a14a4ebe8154ef3609ef5faf69bad4888fba9
+        tag: 1.29.0
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
